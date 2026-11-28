@@ -7,6 +7,13 @@ the new version migrates old stores on open.
 
 ## [Unreleased]
 
+## [0.2.10] - 2026-11-28
+
+The same change as 0.2.9, whose Python source distribution failed to
+build: the in-package license copies are now `LICENSE.txt`, so they no
+longer collide with the repository's `LICENSE` inside the sdist. 0.2.9
+reached crates.io only.
+
 ## [0.2.9] - 2026-11-28
 
 ### Changed

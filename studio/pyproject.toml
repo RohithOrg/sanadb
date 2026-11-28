@@ -4,11 +4,11 @@ build-backend = "maturin"
 
 [project]
 name = "sanadb-studio"
-version = "0.2.9"
+version = "0.2.10"
 description = "Local web UI for a sanadb store: the sanadb-studio binary, installed as a console script"
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICENSE.txt"]
 requires-python = ">=3.9"
 classifiers = [
   "License :: OSI Approved :: MIT License",

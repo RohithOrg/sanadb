@@ -4,11 +4,11 @@ build-backend = "maturin"
 
 [project]
 name = "sanadb"
-version = "0.2.9"
+version = "0.2.10"
 description = "Disk-first embedded vector + metadata store"
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICENSE.txt"]
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.20"]
 classifiers = [
@@ -20,7 +20,7 @@ classifiers = [
 
 [project.optional-dependencies]
 # pip install "sanadb[studio]": the studio binary as a console script.
-studio = ["sanadb-studio==0.2.9"]
+studio = ["sanadb-studio==0.2.10"]
 
 [project.urls]
 Repository = "https://github.com/RohithOrg/sanadb"
