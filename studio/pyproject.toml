@@ -1,15 +1,17 @@
 [build-system]
-requires = ["maturin>=1.5,<2.0"]
+requires = ["maturin>=1.8,<2.0"]
 build-backend = "maturin"
 
 [project]
 name = "sanadb-studio"
-version = "0.2.8"
+version = "0.2.9"
 description = "Local web UI for a sanadb store: the sanadb-studio binary, installed as a console script"
 readme = "README.md"
-license = { text = "MIT OR Apache-2.0" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
 classifiers = [
+  "License :: OSI Approved :: MIT License",
   "Programming Language :: Rust",
   "Topic :: Database",
 ]

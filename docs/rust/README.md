@@ -89,4 +89,5 @@ fault injection. Local filesystems only: the writer lock is an advisory
 
 Status: 0.x, nobody has run it in production yet; the design, the tests
 and the numbers are real, the track record is not there. Python bindings
-are on PyPI as `sanadb`. Licensed under MIT or Apache-2.0, at your option.
+are on PyPI as `sanadb`. Licensed under the MIT License; the text ships
+inside the crate.

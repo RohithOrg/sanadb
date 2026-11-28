@@ -3,11 +3,11 @@ members = [".", "python", "studio"]
 
 [package]
 name = "sanadb"
-version = "0.2.8"
+version = "0.2.9"
 edition = "2024"
 rust-version = "1.89"
 description = "Disk-first embedded vector + metadata store: write-ahead log, memory-mapped DiskANN-style graph index, product quantization, metadata filters"
-license = "MIT OR Apache-2.0"
+license = "MIT"
 repository = "https://github.com/RohithOrg/sanadb"
 readme = "docs/rust/README.md"
 keywords = ["vector", "database", "embedded", "ann", "search"]

@@ -88,5 +88,5 @@ filesystems only: the writer lock is an advisory `flock`.
 
 Status: 0.x, nobody has run it in production yet; the design, the tests
 and the numbers are real, the track record is not there. The Rust crate
-is on crates.io as `sanadb`. Licensed under MIT or Apache-2.0, at your
-option.
+is on crates.io as `sanadb`. Licensed under the MIT License; the text
+ships inside every wheel.

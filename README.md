@@ -191,4 +191,10 @@ The suite covers crash recovery, injected I/O failures, randomly damaged
 index files, cross-process readers, a model-checked random workload, and
 the stores written by every published version (`tests/fixtures/`).
 Releases are cut by tagging `vX.Y.Z`; the workflow publishes the crate and
-the wheels. Licensed under MIT or Apache-2.0, at your option.
+the wheels.
+
+## License
+
+MIT. The full text is in [LICENSE](LICENSE); it ships inside the crate
+and every wheel, and the package metadata declares the single SPDX
+expression `MIT`.

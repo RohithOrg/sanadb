@@ -1,9 +1,9 @@
 [package]
 name = "sanadb-python"
-version = "0.2.8"
+version = "0.2.9"
 edition = "2024"
 description = "Python bindings for sanadb"
-license = "MIT OR Apache-2.0"
+license = "MIT"
 publish = false
 
 [lib]

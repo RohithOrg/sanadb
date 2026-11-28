@@ -7,6 +7,17 @@ the new version migrates old stores on open.
 
 ## [Unreleased]
 
+## [0.2.9] - 2026-11-28
+
+### Changed
+- License: MIT only. Releases up to 0.2.8 were offered under "MIT OR
+  Apache-2.0"; package-curation tools read that as two licenses and the
+  wheels carried no license file, which got the package blocked in a
+  corporate registry. The crate and every wheel now declare the single
+  SPDX expression `MIT`, carry the `License :: OSI Approved :: MIT
+  License` classifier, and include the license text. Nothing changes for
+  anyone who was already using the MIT option.
+
 ## [0.2.8] - 2026-11-17
 
 The fixes and additions that fell out of answering the reviewer's 104
